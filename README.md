@@ -32,6 +32,7 @@ Para isso, produzo cursos preparatórios, laboratórios práticos, simulados, qu
 [![Kiro](https://img.shields.io/badge/Kiro-Extensions-purple)](https://kiro.dev/)
 [![Open VSX](https://img.shields.io/badge/Open%20VSX-Publisher-blue)](https://open-vsx.org/extension/VoceCertificado/txt-color)
 ![JavaScript Developer](https://img.shields.io/badge/JavaScript-Developer-yellow?logo=javascript)
+![Python Developer](https://img.shields.io/badge/Python-Developer-blue?logo=python)
 
 - Amazon Web Services (AWS)
 - Arquiteturas serverless e automação
