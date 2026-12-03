@@ -45,7 +45,7 @@ Para isso, produzo cursos preparatórios, laboratórios práticos, simulados, qu
 
 ### [Respire](https://github.com/edu-lara/respire)
 
-Aplicativo para exercícios de respiração consciente, criado para apoiar práticas de mindfulness.
+Um exercício de respiração guiado para ajudar a diminuir o estresse e a ansiedade.
 
 ### [TXT Color](https://github.com/VoceCertificado/txtcolor)
 

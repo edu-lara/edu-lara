@@ -45,7 +45,7 @@ To support them, I create preparatory courses, hands-on labs, practice exams, qu
 
 ### [Respire](https://github.com/edu-lara/respire)
 
-An app for mindful breathing exercises, designed to support mindfulness practice.
+A guided breathing exercise to help reduce stress and anxiety.
 
 ### [TXT Color](https://github.com/VoceCertificado/txtcolor)
 
