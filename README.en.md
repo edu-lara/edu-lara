@@ -43,6 +43,10 @@ To support them, I create preparatory courses, hands-on labs, practice exams, qu
 
 ## Featured projects
 
+### [Respire](https://github.com/edu-lara/respire)
+
+An app for mindful breathing exercises, designed to support mindfulness practice.
+
 ### [TXT Color](https://github.com/VoceCertificado/txtcolor)
 
 An extension that adds syntax highlighting, visual severity identification, and code folding to plain-text and configuration files.

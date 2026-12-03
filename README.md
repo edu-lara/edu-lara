@@ -43,6 +43,10 @@ Para isso, produzo cursos preparatórios, laboratórios práticos, simulados, qu
 
 ## Projetos em destaque
 
+### [Respire](https://github.com/edu-lara/respire)
+
+Aplicativo para exercícios de respiração consciente, criado para apoiar práticas de mindfulness.
+
 ### [TXT Color](https://github.com/VoceCertificado/txtcolor)
 
 Extensão que adiciona destaque de sintaxe, identificação visual de severidade e recolhimento de blocos em arquivos de texto e configuração.
